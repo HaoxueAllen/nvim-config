@@ -1,0 +1,13 @@
+# Lazy.nvim generated
+plugin/
+
+# Swap files
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+
+# Spell
+spell/
